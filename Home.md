@@ -8,7 +8,7 @@ Welcome to the Project15-A-Client-Based-Formula-Editor wiki!
 
 😺 **J148_이수경** [**@LeeSuKyeong**](https://github.com/LeeSuKyeong)
 
-🐑 **J161_이지은**[**@zlrlo**] (https://github.com/zlrlo)
+🐑 **J161_이지은**[**@zlrlo**](https://github.com/zlrlo)
 
 
 ## 📖 [WIKI Home]()
