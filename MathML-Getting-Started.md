@@ -52,3 +52,24 @@
 
 - `mathcolor` : font color
 - `mathbackground`
+
+```html
+<math>
+    <mi>y</mi>
+
+    <mo>=</mo>
+
+    <mi mathbackground="red">m</mi><mi>x</mi>
+    <mo>+</mo>
+    <mi mathcolor="blue">c</mi>
+
+    <mo>=</mo>
+
+    <mstyle mathbackground="red">
+      <mn>3</mn><mo>t</mo>
+    </mstyle>
+    <mi>x</mi>
+    <mo>+</mo>
+    <mn mathcolor="blue" mathvariant="bold">4</mn>
+</math>
+```
