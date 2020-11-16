@@ -1,3 +1,6 @@
+### 레퍼런스
+  - [LaTex 위키백과](https://ko.wikipedia.org/wiki/LaTeX)
+  - [LaTex 간단한 실습](https://www.youtube.com/watch?v=HDqO2dz1GFw&t=2167s&ab_channel=%EA%B6%8C%ED%98%84%EC%9A%B0)
 ### 👎 Tex
  - 누구든지 적당한 노력을 들이면 고품질의 서적을 생산할 수 있게 하기위해서 만든 시스템입니다.
  - **가상의 평면에 어떤 object들(주로 박스로 이루어진 문자, 그림 등)을 배치하는 것을 '조판(typesetting)이라고 합니다.'**
