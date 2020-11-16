@@ -4,7 +4,7 @@
 ## 🤝 Rules
   <ul> 
     <li><a href='https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/Meeting-Rules'>Meeting Rules</a></li>
-    <li><a href='https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/development-Rules'>development Rules</a></li>  
+    <li><a href='https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/Development-Rules'>development Rules</a></li>  
 </ul>
 
 ## 📖 Document
