@@ -11,14 +11,24 @@
 ## 🧑‍🏫 학습 정리
 
 
-**목표**
-
-**데일리스크럼**
-
-**회의**
-
-**회고**
-
+## 데일리스크럼
+<details>
+ <summary>:smile:데일리 스크럼</summary>
+</details>
+## 회의록
+<details>
+ <summary>:smile:일일 회의록</summary>
+     <ul>
+        <li><a href=''>11월 16일 월요일 회의록</a></li>
+     <ul>
+</details>
+## 회고록
+<details>
+ <summary>:smile:일일 회고록</summary>
+     <ul>
+        <li><a href=''>11월 16일 월요일 회고록</a></li>
+     <ul>
+</details>
 
 
 ## 🗣 피어세션
