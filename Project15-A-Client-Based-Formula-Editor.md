@@ -1,5 +1,3 @@
-# Project15-A-Client-Based-Formula-Editor
-
 ## 👬 Member
 > Project15 A조의 핵심 브레인
 
