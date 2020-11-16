@@ -46,6 +46,23 @@ ex) feat: 제목
     - `develop` branch : 개발
     - `master` branch : 일주일에 한번 배포시 merge
 
+
+#### Labels 전략
+
+- 💩 Bad code : 리팩토링이 필요한 코드(굉장히 지저분한 코드)
+- 🌸 Style : 스타일(style)만 변경
+- 🏑 Fix : 버그 수정
+- 🔨 Refactor : 코드 리팩토링
+- 📥 Build : 새로운 라이브러리 혹은 패키지 설치
+- 🔷 Feature : 기능 추가
+- 📝 Documents : 문서 관리
+- 🌴 Test : 테스트 코드 작성
+- ❓ Question : 질문 사항
+- 🔹 Chore : (코드의 수정 없이) 설정을 변경
+- ☀️ Frontend : 프론트엔드 코드
+- 🌔 Backend : 백엔드 코드
+- ☔  Modify : 코드 변경
+
 #### Branch 전략
 
 - [우아한 형제들 기술 블로그](https://woowabros.github.io/experience/2017/10/30/baemin-mobile-git-branch-strategy.html)
