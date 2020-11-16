@@ -48,3 +48,6 @@
  - 수식이라고 찾기 누르면 밑에 나옵니다.. 너무 많아서 정리 못했어요.. 만약 수식 관련 문법이 필요하면 참고하면 좋을 것 같습니다.
  - [LaTex의 바이블](http://wiki.ktug.org/wiki/wiki.php/KTUGExtDocArchive?action=download&value=essential-kr.pdf)
 
+### 리액트와 관련 라이브러리
+ - https://www.npmjs.com/package/react-latex
+
