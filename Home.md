@@ -1,1 +1,21 @@
 Welcome to the Project15-A-Client-Based-Formula-Editor wiki!
+
+
+## 👬 Member
+> Project15 A조의 핵심 브레인
+
+👨‍🏫 **J099_송진현** [**@thdwlsgus0**](https://github.com/thdwlsgus0)
+
+😺 **J148_이수경** [**@LeeSuKyeong**](https://github.com/LeeSuKyeong)
+
+🐑 **J161_이지은**[**@zlrlo**](https://github.com/zlrlo)
+
+
+## 📖 [WIKI Home]()
+> 팀 그라운드 룰, 스프린트 과정의 기록을 남깁니다.
+
+
+
+
+
+
