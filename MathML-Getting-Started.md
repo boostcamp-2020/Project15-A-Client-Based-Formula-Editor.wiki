@@ -26,3 +26,18 @@
     <mn>3</mn>
   </math>
 ```
+
+### Token Elements
+
+- `mn` : number token
+    - **부호 없는** 정수 또는 실수 포함 
+    - 2, 3.04
+    - 음수는 포함하지 않으며, -(마이너스)는 연산자에 포함된다. 
+
+- `mi` : identifier token
+    - 함수 이름 및 기호, 상수 포함 
+    - x, sin, π
+
+- `mo` : operator token
+     - 수학 연산자 포함 
+     -  +, -, ∑
