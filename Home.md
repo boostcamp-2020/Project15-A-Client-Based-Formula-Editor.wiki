@@ -1,5 +1,5 @@
-Welcome to the Project15-A-Client-Based-Formula-Editor wiki!
-
+# Project15-A-Client-Based-Formula-Editor wiki
+> 걱정없조의 wiki에 오신 것을 환영합니다👐
 
 ## 👬 Member
 > Project15 A조의 핵심 브레인
