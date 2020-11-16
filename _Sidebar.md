@@ -2,7 +2,7 @@
 
 
 ## 🤝 Rules
-  <ul> 
+<ul> 
     <li><a href='https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/Meeting-Rules'>Meeting Rules</a></li>
     <li><a href='https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/Development-Rules'>Development Rules</a></li>  
 </ul>
@@ -10,6 +10,9 @@
 ## 📖 Document
 
 ## 🧑‍🏫 학습 정리
+<ul> 
+    <li><a href='https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/Meeting-Rules'>MathML Getting Started</a></li>
+</ul>
 
 
 ## 데일리스크럼
