@@ -36,3 +36,12 @@
  - Tex를 이용해서 조판을 하려면 Tex 언어의 세부까지 알아야 하고, 객체에 대해서 하나하나 명령을 지시해야합니다.
  - LaTex를 이용해서 미리 정의된 매크로를 이용하여 조판 작업을 손쉽게 할 수 있습니다.
  
+### 📁 변환되는 파일 포맷과 프로그램
+ - 컴파일 과정 
+    - tex 혹은 latex 엔진에 의해서 컴파일 과정에서 파일이 변환되어서 생성이 됩니다.
+ <img width="410" alt="스크린샷 2020-11-17 오전 12 15 25" src="https://user-images.githubusercontent.com/22065725/99270790-0d512c00-286a-11eb-8cf0-7cf8904366b8.png">
+
+### LaTex 수식 참고
+ - 수식이라고 찾기 누르면 밑에 나옵니다.. 너무 많아서 정리 못했어요.. 만약 수식 관련 문법이 필요하면 참고하면 좋을 것 같습니다.
+ - [LaTex의 바이블](http://wiki.ktug.org/wiki/wiki.php/KTUGExtDocArchive?action=download&value=essential-kr.pdf)
+
