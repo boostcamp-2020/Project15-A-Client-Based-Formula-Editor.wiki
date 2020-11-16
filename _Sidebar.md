@@ -11,7 +11,7 @@
 
 ## 🧑‍🏫 학습 정리
 <ul> 
-    <li><a href='https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/Meeting-Rules'>MathML Getting Started</a></li>
+    <li><a href='https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/MathML-Getting-Started'>MathML Getting Started</a></li>
 </ul>
 
 
