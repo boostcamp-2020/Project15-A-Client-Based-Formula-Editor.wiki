@@ -41,3 +41,14 @@
 - `mo` : operator token
      - 수학 연산자 포함 
      -  +, -, ∑
+
+### Styling
+
+- `mathvariant` : font style
+    - normal, bold, italic, bold-italic, script
+
+- `mathsize`  : font size
+    - small, normal, big, 12px
+
+- `mathcolor` : font color
+- `mathbackground`
