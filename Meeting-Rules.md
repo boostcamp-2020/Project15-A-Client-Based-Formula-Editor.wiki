@@ -31,3 +31,7 @@
 
  - 개발 중 문제 발생시 **슬랙**으로 이야기한다.
  - 슬랙으로 해결이 안 될 경우 **zoom**(화면공유)을 이용해서 문제를 함께 해결한다.
+
+### 🌇 하루 마무리 회고
+> 오후 6시 50분 (10분간)
+  - [회고 템플릿 바로가기](https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/%ED%9A%8C%EA%B3%A0-%ED%85%9C%ED%94%8C%EB%A6%BF)
