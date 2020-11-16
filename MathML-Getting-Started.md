@@ -6,10 +6,15 @@
 - `HTML5` 에서 사용 가능
 - 기본적인 수학적 구조는 `mathml.css` 로 충분
 - 헤더에 mathml.css 삽입
-    - `<script src="[https://fred-wang.github.io/mathml.css/mspace.js](https://fred-wang.github.io/mathml.css/mspace.js)"></script>`
+```html
+<script src="[https://fred-wang.github.io/mathml.css/mspace.js](https://fred-wang.github.io/mathml.css/mspace.js)"></script>
+```
 - 더 복잡한 구조가 필요한 경우 MathJax 라이브러리를 MathML 폴리필로 사용한다.
-    - `<script src="[https://fred-wang.github.io/mathjax.js/mpadded-min.js](https://fred-wang.github.io/mathjax.js/mpadded-min.js)"></script>`
-    - 스타일 속성 사용하기 위해서 필요!
+     - 스타일 속성 사용하기 위해서 필요!
+```html
+<script src="[https://fred-wang.github.io/mathjax.js/mpadded-min.js](https://fred-wang.github.io/mathjax.js/mpadded-min.js)"></script>
+```
+
 - MathML의 루트 요소는 `<math>`
 
 ```html
