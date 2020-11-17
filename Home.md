@@ -1,24 +1,43 @@
-# Project15-A-Client-Based-Formula-Editor wiki
 <img width="400" alt="스크린샷 2020-11-17 오후 7 24 08" src="https://user-images.githubusercontent.com/22065725/99378392-b8b1bd80-290a-11eb-8be1-f796a4df61ca.png">
 
-
 > 걱정없조의 wiki에 오신 것을 환영합니다👐
-
-## 👬 Member
-> Project15 A조의 핵심 브레인
-
-👨‍🏫 **J099_송진현** [**@thdwlsgus0**](https://github.com/thdwlsgus0)
-
-😺 **J148_이수경** [**@LeeSuKyeong**](https://github.com/LeeSuKyeong)
-
-🐑 **J161_이지은**[**@zlrlo**](https://github.com/zlrlo)
 
 
 ## 📖 [WIKI Home]()
 > 팀 그라운드 룰, 스프린트 과정의 기록을 남깁니다.
 
+## 👬 Member
+> Project15 A조의 핵심 브레인
+
+|J099 |J148 | J161 |
+| :--:| :--:|  :--:  |
+| 👨‍🏫 **송진현** [**@thdwlsgus0**](https://github.com/thdwlsgus0) | 😺 **이수경** [**@LeeSuKyeong**](https://github.com/LeeSuKyeong) | 🐑 **이지은**[**@zlrlo**](https://github.com/zlrlo)
 
 
+## 📅 데일리 스크럼
+> 매일 아침마다 전날 진행했던 부분과 오늘 진행할 부분을 서로 공유합니다.
+
+| 일 | 월  | 화  | 수  | 목  | 금 | 토 | 피어세션 |
+| - |:--:| -- | -- |:--:| -- |:--:|:--:|
+|   | 16 | [17](https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/2020.11.17-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | [18]() | [19]() | [20]() | 21 | |
+| 22 | [23]() | [24]() | [25]() | [26]()| [27]()| 28 |  |
+| 29 |  [30]()  | [1]()  | [2]() | [3]() | [4]() | 5  |   |
+ 
+
+## 📅 회의록 
+> 하루동안 겪었던 일들을 회의록에 정리합니다.
+| 일 | 월  | 화  | 수  | 목  | 금 | 토 | 피어세션 |
+| - |:--:| -- | -- |:--:| -- |:--:|:--:|
+|   | [16](https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/2020.11.16-%ED%9A%8C%EC%9D%98%EB%A1%9D) | [17]() | [18]() | [19]() | [20]() | 21 | |
+| 22 | [23]() | [24]() | [25]() | [26]()| [27]()| 28 |  |
+| 29 |  [30]()  | [1]()  | [2]() | [3]() | [4]() | 5  |   |
 
 
+## 📅 회고록 
+> 하루동안 느꼈던 일을 회고록에 정리합니다.
+| 일 | 월  | 화  | 수  | 목  | 금 | 토 | 피어세션 |
+| - |:--:| -- | -- |:--:| -- |:--:|:--:|
+|   | [16](https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/2020.11.16-%ED%9A%8C%EC%9D%98%EB%A1%9D) | [17]() | [18]() | [19]() | [20]() | 21 | |
+| 22 | [23]() | [24]() | [25]() | [26]()| [27]()| 28 |  |
+| 29 |  [30]()  | [1]()  | [2]() | [3]() | [4]() | 5  |   |
 
