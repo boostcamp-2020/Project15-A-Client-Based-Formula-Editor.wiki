@@ -1,6 +1,6 @@
 ## 📌 미팅 방법
 
- - [온라인 회의실 바로가기](https://zoom.us/j/99442435771?pwd=alhoT3U3VUxhV0RjMmgrOGRlM0lTdz09)
+ - [zoom 회의실 바로가기](https://zoom.us/j/99442435771?pwd=alhoT3U3VUxhV0RjMmgrOGRlM0lTdz09)
 
  - 진현👨‍🏫, 지은👨‍🌾 (오프라인 : 수`필수`, 토`선택`)
  - 수경😺 (비대면😥)
