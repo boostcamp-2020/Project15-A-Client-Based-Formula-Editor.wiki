@@ -23,7 +23,7 @@
 <details>
  <summary>:smile:일일 회의록</summary>
      <ul>
-        <li><a href=''>11월 16일 월요일 회의록</a></li>
+        <li><a href='https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/2020.11.16-%ED%9A%8C%EC%9D%98%EB%A1%9D'>11월 16일 월요일 회의록</a></li>
      <ul>
 </details>
 <details>
