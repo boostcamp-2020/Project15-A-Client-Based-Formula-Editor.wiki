@@ -7,7 +7,7 @@
     <li><a href='https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/Development-Rules'>Development Rules</a></li>  
 </ul>
 
-## 📖 Document
+
 
 ## 🧑‍🏫 학습 정리
 <ul> 
@@ -16,7 +16,7 @@
 </ul>
 
 
-## 데일리스크럼
+## 📖 Document
 <details>
  <summary>:smile:데일리 스크럼</summary>
 </details>
