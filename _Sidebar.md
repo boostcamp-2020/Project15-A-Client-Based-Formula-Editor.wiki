@@ -20,7 +20,7 @@
 <details>
  <summary>:smile:데일리 스크럼</summary>
      <ul>
-        <li><a href='https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/2020.11.17-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC'>11월 17일 화요일 회의록</a></li>
+        <li><a href='https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/2020.11.17-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC'>11월 17일 화요일 데일리 스크럼</a></li>
      <ul>
 </details>
 <details>
