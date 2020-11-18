@@ -46,6 +46,8 @@
         <li><a href='https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/2020.11.16-%ED%9A%8C%EA%B3%A0%EB%A1%9D'>11월 16일 월요일 회고록</a></li>
         <li><a href='https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/2020.11.17-%ED%9A%8C%EA%B3%A0%EB%A1%9D'>
 11월 17일 화요일 회고록</a></li>
+        <li><a href='https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/2020.11.18-%ED%9A%8C%EA%B3%A0%EB%A1%9D'>
+11월 18일 수요일 회고록</a></li>
      <ul>
 </details>
 
