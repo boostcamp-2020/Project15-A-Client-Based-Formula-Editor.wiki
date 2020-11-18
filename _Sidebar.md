@@ -9,7 +9,7 @@
     <li><a href='https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/Development-Rules'>Development Rules</a></li>  
 </ul>
 
-## 🧑‍🏫 개발 진행 공유
+## 🤖 개발 진행 공유
 <ul> 
     <li><a href='https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/MathML-Getting-Started'>기획서</a></li>
     <li><a href='https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/LaTex%EC%99%80-MathML(%EA%B3%84%EC%86%8D-%EC%88%98%EC%A0%95-%EC%98%88%EC%A0%95)'>백로그</a></li>
