@@ -19,7 +19,7 @@
 
 | 일 | 월  | 화  | 수  | 목  | 금 | 토 | 피어세션 |
 | - |:--:| -- | -- |:--:| -- |:--:|:--:|
-|   | 16 | [17](https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/2020.11.17-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | [18](https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/11%EC%9B%94-18%EC%9D%BC-%EC%88%98%EC%9A%94%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | [19]() | [20]() | 21 | |
+|   | 16 | [17](https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/2020.11.17-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | [18](https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/2020.11.18-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | [19]() | [20]() | 21 | |
 | 22 | [23]() | [24]() | [25]() | [26]()| [27]()| 28 |  |
 | 29 |  [30]()  | [1]()  | [2]() | [3]() | [4]() | 5  |   |
 | 6 |  [7]()  | [8]()  | [9]() | [10]() | [11]() | 12  |   |
