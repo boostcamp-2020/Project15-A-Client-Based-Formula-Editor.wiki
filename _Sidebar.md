@@ -1,8 +1,3 @@
-## 💡 Project
-  <ul>
-    <li><a href='https://onedrive.live.com/Edit.aspx?resid=E174B6342ECA8033!1071&PreviousSessionID=5333b70e-e467-4ace-951b-7b9115ae6be6'>A조 기획서</a></li>
-  </ul>
-
 ## 🤝 Rules
 <ul> 
     <li><a href='https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/Meeting-Rules'>Meeting Rules</a></li>
