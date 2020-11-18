@@ -11,7 +11,7 @@
 
 ## 🤖 개발 진행 공유
 <ul> 
-    <li><a href='https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/MathML-Getting-Started'>기획서</a></li>
+    <li><a href='https://1drv.ms/p/s!AjOAyi40tnThiC_xkMVTP-3dS5WD?e=Uwh4Yd'>기획서</a></li>
     <li><a href='https://docs.google.com/spreadsheets/d/1OoeHLRpVQeBqGP85yx6EhUYGNtp8ajdjJ3Bat11WGBc/edit#gid=1554475908'>상세요구사항정리(백로그)</a></li>
 <li><a href='https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/%EB%94%94%EC%9E%90%EC%9D%B8-%EA%B8%B0%ED%9A%8D'>디자인</a></li>
 </ul>
