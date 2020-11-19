@@ -1,3 +1,8 @@
+## 🛩️ Goals
+<ul>
+   <li><a href=''>개발 목표</a></li>
+</ul>
+
 ## 🤝 Rules
 <ul> 
     <li><a href='https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/Meeting-Rules'>Meeting Rules</a></li>
