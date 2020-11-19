@@ -1,7 +1,8 @@
 ## 🤝 Rules
 <ul> 
     <li><a href='https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/Meeting-Rules'>Meeting Rules</a></li>
-    <summary>test</summary>
+    <detail><summary>test</summary></detail>
+    
     <li><a href='https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/Development-Rules'>Development Rules</a></li>  
 </ul>
 
