@@ -2,7 +2,7 @@
 <ul> 
     <li><a href='https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/Meeting-Rules'>Meeting Rules</a></li>
     <li><a href='https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/Development-Rules'>Development Rules</a></li>
-    <li><a href='https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/Git-%EC%82%AC%EC%9A%A9-%EA%B7%9C%EC%B9%99'>Git 사용 규칙</a></li>
+    <li><a href='https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/Git-%EC%82%AC%EC%9A%A9-%EA%B7%9C%EC%B9%99'>GitHub 사용 규칙</a></li>
     <li><a href='https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/Branch-%EC%A0%84%EB%9E%B5'>Branch 전략</a></li>
 
 </ul>
