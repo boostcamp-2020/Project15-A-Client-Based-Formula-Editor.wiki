@@ -1,5 +1,6 @@
 > **걱정없조**의 wiki에 오신 것을 환영합니다👐
-  - 클라이언트 수식 편집기 개발
+  
+ <img width="315" alt="스크린샷 2020-11-20 오후 1 58 58" src="https://user-images.githubusercontent.com/22065725/99762936-f5fd9180-2b3c-11eb-9ca8-3d9549fb34ef.png">
  
 ## 📖 [WIKI Home]()
 > 팀 그라운드 룰, 스프린트 과정의 기록을 남깁니다.
