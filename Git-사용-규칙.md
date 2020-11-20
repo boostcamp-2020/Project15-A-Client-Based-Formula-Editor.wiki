@@ -21,6 +21,7 @@
 - `Milestone` 선택
 - `작업 내용` 작성 (commit 내용 바탕으로)
 - 팀원들의 `리뷰` 진행
+- 각 feature별로 브랜치 생성
 - Develop Branch 또는 Master Branch에 `Merge`
     - `develop` branch : 개발
     - `master` branch : 일주일에 한번 배포시 merge
