@@ -47,7 +47,7 @@
      <ul>
 </details>
 <details>
- <summary>:smile:일일 회고록</summary>
+ <summary>:smile:주간 회고록</summary>
      <ul>
         <li><a href='https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/2020.11.16-%ED%9A%8C%EA%B3%A0%EB%A1%9D'>11월 16일 월요일 회고록</a></li>
         <li><a href='https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/2020.11.17-%ED%9A%8C%EA%B3%A0%EB%A1%9D'>
