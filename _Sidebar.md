@@ -24,7 +24,10 @@
     <li><a href='https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/MathML-Getting-Started'>MathML Getting Started</a></li>
     <li><a href='https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/LaTex%EC%99%80-MathML(%EA%B3%84%EC%86%8D-%EC%88%98%EC%A0%95-%EC%98%88%EC%A0%95)'>LaTex와 MathML</a></li>
     <li><a href='https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/webpack%EA%B3%BC-babel-%EC%84%B8%ED%8C%85'>webpack과 babel설정</a></li>
-    <li><a href='https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/webpack-bundle%EB%90%98%EB%8A%94-%ED%8C%8C%EC%9D%BC-%ED%81%AC%EA%B8%B0-%EC%A4%84%EC%9D%B4%EA%B8%B0'>webpack bundle파일 줄이기</a></li>
+    <li><a href='https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/webpack-bundle%EB%90%98%EB%8A%94-%ED%8C%8C%EC%9D%BC-%ED%81%AC%EA%B8%B0-%EC%A4%84%EC%9D%B4%EA%B8%B0'>webpack bundle파일 줄이기</a> 
+    </li>
+    <li><a href='https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/webpack-bundle%EB%90%98%EB%8A%94-%ED%8C%8C%EC%9D%BC-%ED%81%AC%EA%B8%B0-%EC%A4%84%EC%9D%B4%EA%B8%B0'>react-mathquill 공식문서 정리</a> 
+    </li>
 </ul>
 
 
