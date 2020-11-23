@@ -26,7 +26,7 @@
     <li><a href='https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/webpack%EA%B3%BC-babel-%EC%84%B8%ED%8C%85'>webpack과 babel설정</a></li>
     <li><a href='https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/webpack-bundle%EB%90%98%EB%8A%94-%ED%8C%8C%EC%9D%BC-%ED%81%AC%EA%B8%B0-%EC%A4%84%EC%9D%B4%EA%B8%B0'>webpack bundle파일 줄이기</a> 
     </li>
-    <li><a href='https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/react-mathquill--npm'>react-mathquill 공식문서 정리</a> 
+    <li><a href='https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/react-mathquill--npm'>react-mathquill 정리</a> 
     </li>
 </ul>
 
