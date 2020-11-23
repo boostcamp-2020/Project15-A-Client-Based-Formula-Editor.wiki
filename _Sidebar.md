@@ -16,7 +16,7 @@
     <li><a href='https://docs.google.com/spreadsheets/d/1OoeHLRpVQeBqGP85yx6EhUYGNtp8ajdjJ3Bat11WGBc/edit#gid=1554475908'>상세요구사항정리(백로그)</a></li>
 <li><a href='https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/%EB%94%94%EC%9E%90%EC%9D%B8-%EA%B8%B0%ED%9A%8D'>디자인</a></li>
     <li><a href='https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/%EC%82%AC%EC%9A%A9-%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D'>사용 기술 스택</a></li>
-   <li><a href=''>멘토 미팅</a></li>
+   <li><a href='https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/%EB%A9%98%ED%86%A0-%EB%AF%B8%ED%8C%85'>멘토 미팅</a></li>
 </ul>
 
 ## 🧑‍🏫 학습 정리
