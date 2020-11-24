@@ -74,6 +74,7 @@
 ## 🔥 트러블 슈팅 
 <ul>
         <li><a href='https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/%EB%93%9C%EB%9E%98%EA%B7%B8%EC%95%A4%EB%93%9C%EB%A1%AD-%EB%AC%B8%EC%A0%9C'>드래그앤드롭 문제</a></li>
+        <li><a href='https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/%EB%93%9C%EB%9E%98%EA%B7%B8%EC%95%A4%EB%93%9C%EB%A1%AD-%EB%AC%B8%EC%A0%9C'>타입스크립트 관련 문제</a></li>
 
 <ul>
 
