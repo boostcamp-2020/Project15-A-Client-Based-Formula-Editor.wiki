@@ -28,6 +28,7 @@
     </li>
     <li><a href='https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/react-mathquill--npm'>react-mathquill 정리</a> 
     </li>
+    <li><a href='https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/redux%EC%97%90-%EB%8C%80%ED%95%9C-%EC%9D%B4%ED%95%B4%EC%99%80-setting'>redux setting 및 공부</a></li>
 </ul>
 
 
