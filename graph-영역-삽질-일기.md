@@ -70,16 +70,16 @@
 - subsection에 state에 따라 `display` 변경해주니 기능은 구현됬다.
 - 애니메이션 효과를 주기 시작하면서 다시 삽질이 시작되었다.
   - mainSection과 subSection이 함께 줄어들고 늘어나야하는데, `SlideUp`시에는 이미 mainSection이 줄어들고 남은 공간에 `transition`이 이동되는 문제
-  - 'SlideDown'에서는 `display: none' 때문에 애니메이션 효과없이 그냥 닫겨버리는 문제
-  - 첫번째 시도: setTimeout로 animation과 close에 시간차를 준다.
-    - velopert의 styled-component 관련 비슷한 코드가 있는 것 같아서 활용했지만 실패
-  - 두번째 시도: flex 속성 animation 활용하기
+  - 'SlideDown'에서는 `display: none` 때문에 애니메이션 효과없이 그냥 닫겨버리는 문제
+  - 첫번째 시도: `setTimeout`로 animation과 close에 시간차를 준다.
+    - velopert의 `styled-component` 관련 비슷한 코드가 있는 것 같아서 활용했지만 실패
+  - 두번째 시도: flex 속성 animation 활용하기  
     **참고 
     - http://jsfiddle.net/L8hktsgn/11/
     - https://jsfiddle.net/MadLittleMods/EM4xL/
-    **
+    **  
     - 위 링크들을 참고하여 flex 속성 값을 활용해 animation 주는 방법을 시도했다. 
-    - section에 `transition: 1s all`을 주어 flexbox에 animationi 효과를 주었다.
+    - section에 ```transition: 1s all```을 주어 `flexbox`에 animation 효과를 주었다.
     - mainSection과 subSection 영역 비율을 맞추기위해 flex 비율을 2:1로 주었다.
     - state에 따라 flex-grow를 1과 0으로 변경하여 원하는 기능을 구현할 수 있었다.
 
