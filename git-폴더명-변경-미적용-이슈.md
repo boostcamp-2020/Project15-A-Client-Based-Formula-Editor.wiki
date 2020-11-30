@@ -18,6 +18,6 @@ git config core.ignorecase false
 이후 push할 경우 기존 폴더도 생성되어있었다.
 따라서 이미 push되어있는 원격 저장소의 untracked인 파일들을 지워줘야한다.
 ```bash
-git rm -r --cahced .
+git rm -r --cached .
 ```
---cahced 옵션은 remote repo의 파일을 지운다 [참고](https://mygumi.tistory.com/103)
+--cached 옵션은 remote repo의 파일을 지운다 [참고](https://mygumi.tistory.com/103)
