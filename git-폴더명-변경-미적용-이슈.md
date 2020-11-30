@@ -14,3 +14,9 @@ git config를 변경하면 적용이 가능하다.
 ```bash
 git config core.ignorecase false
 ```
+**문제점**
+이후 push할 경우 기존 폴더도 생성되어있다.
+따라서 untracked인 파일들을 지워줘야한다.
+```bash
+git rm -r --cahced .
+```
