@@ -20,3 +20,4 @@ git config core.ignorecase false
 ```bash
 git rm -r --cahced .
 ```
+--cahced 옵션은 remote repo의 파일을 지운다 [참고](https://mygumi.tistory.com/103)
