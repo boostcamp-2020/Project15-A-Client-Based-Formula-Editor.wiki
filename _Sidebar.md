@@ -90,6 +90,7 @@
         <li><a href='https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/%EB%93%9C%EB%9E%98%EA%B7%B8%EC%95%A4%EB%93%9C%EB%A1%AD-%EB%AC%B8%EC%A0%9C'>드래그앤드롭 이슈</a></li>
         <li><a href='https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/%ED%83%80%EC%9E%85%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8-%EA%B4%80%EB%A0%A8-%EC%9D%B4%EC%8A%88'>타입스크립트 관련 이슈</a></li>
         <li><a href='https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/graph-%EC%98%81%EC%97%AD-%EC%82%BD%EC%A7%88-%EC%9D%BC%EA%B8%B0'>graph 영역 관련 삽질 일기</a></li>
+        <li><a href='https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/git-%ED%8F%B4%EB%8D%94%EB%AA%85-%EB%B3%80%EA%B2%BD-%EB%AF%B8%EC%A0%81%EC%9A%A9-%EC%9D%B4%EC%8A%88'>graph 영역 관련 삽질 일기</a></li>
 
 <ul>
 
