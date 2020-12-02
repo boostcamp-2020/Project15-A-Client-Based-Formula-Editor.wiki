@@ -51,4 +51,50 @@
  참고 
 [MIME 타입에 대한 설명](https://developer.mozilla.org/ko/docs/Web/HTTP/Basics_of_HTTP/MIME_types)
 
+1. 위의 방식으로 진행하게 되면 문제점이 발생하게 된다.
+  - document.querySelector로 클래스를 지정할 경우 리액트에 의해서 변환된 클래스 이름으로 인해서 에러가 발생합니다.
+  - 이러한 에러를 해결하는 방법을 여러가지 생각해보았고, 그 중에서 좀 괜찮다고 판단했던 방법을 제시하려고 합니다.
+
+2. useRef와 redux를 이용해서 문제 해결해보기
+  - useRef는 컴포넌트 내에서 dom 조작을 할 수 있도록 도와줍니다. 따라서 이 녀석을 이용하면 해결할 수 있을거라는 판단하에 진행하게 되었습니다.
+  - useRef는 컴포넌트 내에서만 접근이 가능하기에 Redux를 이용해서 문제를 해결하려고 노력하였습니다.
+
+3. 새로운 소스
+  - useRef를 이용해서 ref의 값을 초기화합니다.
+  - dispatch를 이용해서 mathquill 영역을 저장합니다.
+  - useSelector를 이용해서 상태값을 가져오고 html2canvas를 통해서 다시 저장해줍니다.
+ 
+  ```
+  const mainSectionRef = useRef<HTMLDivElement>(null);
+   
+  useEffect(() => {
+    dispatch(getMathQuillContainer(mainSectionRef));
+  }, []);
+  ```
+  ```
+const { mathQuillContainer } = useSelector(
+    (state: RootState) => state.getMathQuillReducer
+  );
+  const onClickImageSaveHandler = async () => {
+    const mathquillSection = mathQuillContainer.current;
+
+    const canvas = await html2canvas(mathquillSection);
+
+    const imageUrl = canvas.toDataURL('image/gif');
+
+    const aTag = document.createElement('a');
+
+    document.body.appendChild(aTag);
+
+    aTag.download = '수식 저장.gif';
+
+    aTag.href = imageUrl;
+
+    aTag.click();
+
+    document.body.removeChild(aTag);
+  };
+```
+
+
 
