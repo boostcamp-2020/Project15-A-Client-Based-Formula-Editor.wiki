@@ -51,6 +51,8 @@
  참고 
 [MIME 타입에 대한 설명](https://developer.mozilla.org/ko/docs/Web/HTTP/Basics_of_HTTP/MIME_types)
 
+### 새로운 접근 
+
 1. 위의 방식으로 진행하게 되면 문제점이 발생하게 된다.
   - document.querySelector로 클래스를 지정할 경우 리액트에 의해서 변환된 클래스 이름으로 인해서 에러가 발생합니다.
   - 이러한 에러를 해결하는 방법을 여러가지 생각해보았고, 그 중에서 좀 괜찮다고 판단했던 방법을 제시하려고 합니다.
