@@ -20,7 +20,7 @@
 | - |:--:| -- | -- |:--:| -- |:--:|:--:|
 |   | 16 | [17](https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/2020.11.17-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | [18](https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/2020.11.18-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | [19](https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/2020.11.19-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | [20]() | 21 | |
 | 22 | [23](https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/2020.11.23-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | [24](https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/2020.11.24-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC) | [25](https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/2020.11.25-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | [26]()| [27]()| 28 |  |
-| 29 |  [30](https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/2020.11.30-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)  | [1]()  | [2]() | [3]() | [4]() | 5  |   |
+| 29 |  [30](https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/2020.11.30-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)  | [1]()  | [2]() | [3]() | [4](https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/12%EC%9B%94-4%EC%9D%BC-%EA%B8%88%EC%9A%94%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | 5  |   |
 | 6 |  [7]()  | [8]()  | [9]() | [10]() | [11]() | 12  |   |
 | 13 |  [14]()  | [15]()  | [16]() | [17]() | [18]() | 19  |   | 
 
