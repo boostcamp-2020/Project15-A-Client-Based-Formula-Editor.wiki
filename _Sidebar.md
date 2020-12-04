@@ -94,7 +94,7 @@
 ## 🗣 피어세션
 <ul> 
     <li><a href='https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/2020.11.27-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98'>11월 27일 피어세션</a></li>
-
+    <li><a href='https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/12%EC%9B%94-4%EC%9D%BC-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98'>12월 4일 피어세션</a></li>
 </ul>
 
 ## 🔥 트러블 슈팅 
