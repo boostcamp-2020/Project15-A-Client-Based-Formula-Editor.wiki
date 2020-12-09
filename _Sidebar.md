@@ -110,6 +110,8 @@
         <li><a href='https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/graph-%EC%98%81%EC%97%AD-%EC%82%BD%EC%A7%88-%EC%9D%BC%EA%B8%B0'>graph 영역 관련 삽질 일기</a></li>
         <li><a href='https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/git-%ED%8F%B4%EB%8D%94%EB%AA%85-%EB%B3%80%EA%B2%BD-%EB%AF%B8%EC%A0%81%EC%9A%A9-%EC%9D%B4%EC%8A%88'>git 폴더명 변경 미적용 이슈</a></li>
         <li><a href='https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/canvas-document.querySelector-%EC%9D%B4%EC%8A%88'>canvas 이슈</li></a>
+        <li><a href='https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/outsideClick-%EC%9D%B4%EC%8A%88'>outsideClick & action type 이슈</li></a>
+
 
 <ul>
 
