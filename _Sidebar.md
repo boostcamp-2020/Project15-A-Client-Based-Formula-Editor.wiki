@@ -80,6 +80,7 @@
         <li><a href='https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/2020.12.07-%ED%9A%8C%EC%9D%98%EB%A1%9D'>
 12월 7일 월요일 회의록</a></li>
         <li><a href='https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/12%EC%9B%94-8%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D'>12월 8일 화요일 회의록</a></li>
+        <li><a href='https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/12%EC%9B%94-9%EC%9D%BC-%EC%88%98%EC%9A%94%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D'>12월 9일 수요일 회의록</a></li>
      <ul>
 </details>
 <details>
