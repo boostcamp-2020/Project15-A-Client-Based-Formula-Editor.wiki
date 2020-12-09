@@ -1,14 +1,14 @@
 outSideClick을 구현하면서 있었던 이슈를 정리해보겠습니다.
 
 ### 1. 
-처음에는 dropdown button들의 상위 컴포넌트인 <StyleComponent.Attributes>에 ref를 걸어두어 outsideClick을 만들려고 했습니다.
-해당 컴포넌트 외 클릭 시 드롭다운이 close되지만, 다른 dropdown 버튼을 클릭하면 같은 드롭다운이라고 인식되어 outsideClick이 동작하지 않는 문제가 발생했습니다.
+처음에는 dropdown button들의 상위 컴포넌트인 <StyleComponent.Attributes>에 ref를 걸어두어 outsideClick을 만들려고 했습니다.  
+해당 컴포넌트 외 클릭 시 드롭다운이 close되지만, 다른 dropdown 버튼을 클릭하면 같은 드롭다운이라고 인식되어 outsideClick이 동작하지 않는 문제가 발생했습니다.  
 
 ### 2.
-문제 해결을 위해 각각의 버튼에 ref를 주어 outsideClick을 구현하기로 결정했습니다.
-각 컴포넌트마다 useEffect와 outsideClick function을 구현해서 동작되는 것을 확인했습니다.
-그리고 해당 부분이 중복적으로 계속 작성해야했기 때문에 outsideClick이라는 훅을 만들어 재사용하도록 했습니다.
-아래는 작성한 파일입니다.
+문제 해결을 위해 각각의 버튼에 ref를 주어 outsideClick을 구현하기로 결정했습니다.  
+각 컴포넌트마다 useEffect와 outsideClick function을 구현해서 동작되는 것을 확인했습니다.  
+그리고 해당 부분이 중복적으로 계속 작성해야했기 때문에 outsideClick이라는 훅을 만들어 재사용하도록 했습니다.  
+아래는 작성한 파일입니다.  
 
 ```javascript 
 //hooks/outsideClick.ts
@@ -40,12 +40,13 @@ export default outsideClick;
 ```
 
 ### 3.
-outside click 시 정상적으로 작동하는 것을 확인했습니다.
-다만, 그림판 드롭다운의 경우 닫겨서는 안되기 때문에 별도의 처리를 해야했고, 이 과정에서 그림판 드롭다운과 다른 드롭다운이 함께 켜져있는 상태에서 outsideClick 시 두 개다 close되는 이슈를 발견했습니다.
+outside click 시 정상적으로 작동하는 것을 확인했습니다.  
+다만, 그림판 드롭다운의 경우 닫겨서는 안되기 때문에 별도의 처리를 해야했고, 이 과정에서 그림판 드롭다운과 다른 드롭다운이 함께 켜져있는 상태에서 outsideClick 시 두 개다 close되는 이슈를 발견했습니다.  
 
-원인은 `store/modules`에 있는 각 리듀서의 action type들이 겹쳐있기 때문이었습니다.
-별도의 파일에서 작성한 `createAction`하여 호출했음에도 같은 action으로 인식하여 함께 닫겼습니다.
-action type 선언 시 접두로사로 파일명을 붙인 '파일명/CLOSE'로 변경했더니 해당 문제를 해결할 수 있었습니다.
+
+원인은 `store/modules`에 있는 각 리듀서의 action type들이 겹쳐있기 때문이었습니다.  
+별도의 파일에서 작성한 `createAction`하여 호출했음에도 같은 action으로 인식하여 함께 닫겼습니다.  
+action type 선언 시 접두로사로 파일명을 붙인 '파일명/CLOSE'로 변경했더니 해당 문제를 해결할 수 있었습니다.  
 
 ex) 
 ```javascript
@@ -76,11 +77,11 @@ export const fontColorDropdownHandler = handleActions(
 );
 ```
 위와 같이 선언되어있을 때, outSideClick을 발생시키면 outSideClick 내 click function에서
-`dispatch(fontColorDropdown.closeDropdown())`를 발생시킵니다.
-이 때, action type 명이 CLOSE로 같아서 fontColorDropdown의 closeDropdown을 실행했음에도 drawDropdown의 closeDropdown도 발생하게 됩니다.
+`dispatch(fontColorDropdown.closeDropdown())`를 발생시킵니다.  
+이 때, action type 명이 CLOSE로 같아서 fontColorDropdown의 closeDropdown을 실행했음에도 drawDropdown의 closeDropdown도 발생하게 됩니다.  
 
 #### ACTION TYPE 문제해결
-앞서 말했듯이, ACTION TYPE 앞에 접두어를 붙여 다른 ACTION으로 인식하여 문제를 해결합니다.
+앞서 말했듯이, ACTION TYPE 앞에 접두어를 붙여 다른 ACTION으로 인식하여 문제를 해결합니다.  
 
 EX)  
 ```javascript
