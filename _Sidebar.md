@@ -116,7 +116,7 @@
         <li><a href='https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/git-%ED%8F%B4%EB%8D%94%EB%AA%85-%EB%B3%80%EA%B2%BD-%EB%AF%B8%EC%A0%81%EC%9A%A9-%EC%9D%B4%EC%8A%88'>git 폴더명 변경 미적용 이슈</a></li>
         <li><a href='https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/canvas-document.querySelector-%EC%9D%B4%EC%8A%88'>canvas 이슈</li></a>
         <li><a href='https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/outsideClick-%EC%9D%B4%EC%8A%88'>outsideClick & action type 이슈</li></a>
-        <li><a href='https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/%EA%B7%B8%EB%9E%98%ED%94%84%EA%B0%80-%EC%A4%91%EC%B2%A9%EB%90%98%EB%8A%94-%EC%9D%B4%EC%8A%88'>outsideClick & action type 이슈</li></a>
+        <li><a href='https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/%EA%B7%B8%EB%9E%98%ED%94%84%EA%B0%80-%EC%A4%91%EC%B2%A9%EB%90%98%EB%8A%94-%EC%9D%B4%EC%8A%88'>그래프 중첩 이슈</li></a>
 
 <ul>
 
