@@ -56,8 +56,6 @@
         <li><a href='https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/12%EC%9B%94-8%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC'>12월 8일 화요일 스크럼</a></li>
         <li><a href='https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/12%EC%9B%94-9%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC'>12월 9일 수요일 스크럼</a></li>
         <li><a href='https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/12%EC%9B%94-10%EC%9D%BC-%EB%AA%A9%EC%9A%94%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC'>12월 10일 목요일 스크럼</a></li>
-
-
      <ul>
 </details>
 <details>
@@ -99,7 +97,6 @@
         <li><a href='https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/2020.11.27-%ED%9A%8C%EA%B3%A0%EB%A1%9D'>11월 27일 금요일 회고록</a></li>
         <li><a href='https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/2020.12.04-%ED%9A%8C%EA%B3%A0%EB%A1%9D'>12월 04일 금요일 회고록</a></li>
         <li><a href='https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/2020.12.11-%ED%9A%8C%EA%B3%A0%EB%A1%9D'>12월 11일 금요일 회고록</a></li>
-
      <ul>
 </details>
 
