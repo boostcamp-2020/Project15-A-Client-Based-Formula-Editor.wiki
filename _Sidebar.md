@@ -120,6 +120,7 @@
         <li><a href='https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/canvas-document.querySelector-%EC%9D%B4%EC%8A%88'>canvas 이슈</li></a>
         <li><a href='https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/outsideClick-%EC%9D%B4%EC%8A%88'>outsideClick & action type 이슈</li></a>
         <li><a href='https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/%EA%B7%B8%EB%9E%98%ED%94%84%EA%B0%80-%EC%A4%91%EC%B2%A9%EB%90%98%EB%8A%94-%EC%9D%B4%EC%8A%88'>그래프 중첩 이슈</li></a>
+        <li><a href='https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/canvas%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EB%88%88-%EC%95%A0%EB%8B%88%EB%A9%94%EC%9D%B4%EC%85%98-%EB%A7%8C%EB%93%A4%EA%B8%B0'>canvas를 이용한 눈 애니메이션 만들기</a></li>
 
 <ul>
 
