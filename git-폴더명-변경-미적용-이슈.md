@@ -21,3 +21,5 @@ git config core.ignorecase false
 git rm -r --cached .
 ```
 --cached 옵션은 remote repo의 파일을 지운다 [참고](https://mygumi.tistory.com/103)
+
+하지만, 2번 방식은 최후의 방법이니 1번방식을 통해 폴더명 바꾸는 것을 권장합니다.
