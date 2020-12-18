@@ -1,5 +1,6 @@
 > **걱정없조**의 wiki에 오신 것을 환영합니다👐
-<img width="300" alt="스크린샷 2020-11-24 오후 1 04 35" src="https://user-images.githubusercontent.com/22065725/100047369-a62d0c00-2e55-11eb-9c45-31efb27d667d.png">
+<p align="center">
+<img src="./src/utils/svg/header/logo.svg" width="400" height="300"></p>
 
  
 ## 📖 [WIKI Home]()
