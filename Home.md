@@ -1,5 +1,7 @@
 > **걱정없조**의 wiki에 오신 것을 환영합니다👐
- 
+<p align="center">
+ <img src="https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/blob/master/src/utils/svg/header/logo.svg" width="400" height="300">
+</p>
 ## 📖 [WIKI Home]()
 > 팀 그라운드 룰, 스프린트 과정의 기록을 남깁니다.
 
