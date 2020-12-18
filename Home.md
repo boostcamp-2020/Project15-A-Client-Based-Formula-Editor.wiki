@@ -1,6 +1,4 @@
 > **걱정없조**의 wiki에 오신 것을 환영합니다👐
-<p align="center">
-<img src="https://user-images.githubusercontent.com/68647194/102596183-26e0de80-415c-11eb-9652-21c695525b6b.png" width="400" height="300"></p>
  
 ## 📖 [WIKI Home]()
 > 팀 그라운드 룰, 스프린트 과정의 기록을 남깁니다.
