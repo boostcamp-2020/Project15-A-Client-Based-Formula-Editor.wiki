@@ -131,6 +131,8 @@
         <li><a href='https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/canvas%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EB%88%88-%EC%95%A0%EB%8B%88%EB%A9%94%EC%9D%B4%EC%85%98-%EB%A7%8C%EB%93%A4%EA%B8%B0'>canvas를 이용한 눈 애니메이션 만들기</a></li>
         <li><a href='https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/MathSection-%EC%98%81%EC%97%AD%EC%9D%B4-%EB%8B%A4%EB%A5%B8-%EC%98%81%EC%97%AD%EC%9D%84-%EB%B0%80%EC%96%B4%EB%82%B4%EB%8A%94-%EC%9D%B4%EC%8A%88'>가운데 영역이 나머지 영역을 밀어내는 이슈</a></li>
         <li><a href='https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/history-%EA%B4%80%EB%A0%A8-mathquill%EC%9D%B4-undefined%EB%90%98%EB%8D%98-%EC%9D%B4%EC%8A%88'>undo,redo undefined 이슈</a></li>
+        <li><a href='https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/setInterval()-%EB%AC%B8%EC%A0%9C
+'>setInterval() 문제</a></li>
 
 <ul>
 
