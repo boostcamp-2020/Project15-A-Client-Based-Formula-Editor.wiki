@@ -36,3 +36,4 @@ latex: newLaTex,
 nextLaTex: [],
 ```
 
+[로직 구현에 참고한 사이트](https://codesandbox.io/s/32rqn6zq0p?file=/src/use-history.js)
