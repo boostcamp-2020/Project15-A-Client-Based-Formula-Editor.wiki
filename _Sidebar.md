@@ -114,11 +114,6 @@
     <li><a href='https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/12%EC%9B%94-11%EC%9D%BC-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98'>12월 11일 피어세션</a></li>
 </ul>
 
-## 👍 데모데이 질문리스트 
-<ul>
-  <li><a href='https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/%EB%8D%B0%EB%AA%A8%EB%8D%B0%EC%9D%B4-%EC%A7%88%EB%AC%B8%EB%A6%AC%EC%8A%A4%ED%8A%B8'>데모데이 질문리스트</a></li>
-</ul>
-
 ## 🔥 트러블 슈팅 
 <ul>
         <li><a href='https://github.com/boostcamp-2020/Project15-A-Client-Based-Formula-Editor/wiki/%EB%93%9C%EB%9E%98%EA%B7%B8%EC%95%A4%EB%93%9C%EB%A1%AD-%EB%AC%B8%EC%A0%9C'>드래그앤드롭 이슈</a></li>
