@@ -23,7 +23,7 @@ npm install react-dnd-html5-backend
 
 - `useDrag` : **드래그 할  컴포넌트**에서 사용한다.
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/2fa6836e-f626-4d0d-93c4-246eae3e5ccc/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/2fa6836e-f626-4d0d-93c4-246eae3e5ccc/Untitled.png)
+
 
 ```jsx
 const [{ isDragging }, drag] = useDrag({
@@ -55,7 +55,6 @@ return (
 
 - `useDrop` : 드래그 컴포넌트를 **내려 놓는 컴포넌트에서** 사용한다.
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/721d14a2-2940-4049-bb4d-123f9881b331/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/721d14a2-2940-4049-bb4d-123f9881b331/Untitled.png)
 
 ```jsx
 const [{ canDrop, isOver }, drop] = useDrop({
