@@ -23,7 +23,7 @@ ex) feat: 제목
 - 함수는 화살표 함수 방식으로 작성한다.
 - var를 쓰지 않고, const와 let으로 구성한다.(단, const를 주로 쓰되 변수의 값 변경이 필요할 경우 let을 쓴다.) -- eslint 
 - image, svg는 -로 작성한다.(ex. erase-check.svg) 
-- 변수명은 camel case로 작성한다. (issueLabel)
+- 변수명은 camelCase로 작성한다. (issueLabel)
 - .jsx를 제외한 파일명 중 단어가 한 개일 경우는 소문자로 작성한다. ex) category.js
 - .jsx 파일의 파일명은 PascalCase를 사용한다. ex) LoginPage.jsx
 - webpack alias를 이용해서 파일 절대 경로로 import, export 사용 
